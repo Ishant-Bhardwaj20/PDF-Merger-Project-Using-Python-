@@ -32,5 +32,6 @@ The project also includes basic error handling. For example, if a user tries to 
 * Handling exceptions and errors
 * Working with file paths and file names
 * Connecting different functions to build a complete application
+* 
 
 This project was mainly created as a learning project to improve my practical understanding of Python. It helped me move beyond basic Python concepts and understand how Python can be used to build simple desktop applications that perform useful tasks.
