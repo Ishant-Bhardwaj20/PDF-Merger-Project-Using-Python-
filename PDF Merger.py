@@ -3,6 +3,7 @@ from tkinter import filedialog, messagebox
 from pypdf import PdfWriter
 import os
 
+# Here we are Defining a Function for Selecting PDFs, Docx, And other files for merging  Themm In the One PDF :-
 def select_pdfs():
     files = filedialog.askopenfilenames(
         title="Select PDF files to merge",
@@ -12,6 +13,8 @@ def select_pdfs():
         pdf_list.delete(0, tk.END)
         for file in files:
             pdf_list.insert(tk.END, file)
+
+# Here we are Defining a function for merging The pdfs, Docx files after Selecting Them with the Select_PDf function................ :-
 
 def merge_pdfs():
     pdfs = list(pdf_list.get(0, tk.END))
